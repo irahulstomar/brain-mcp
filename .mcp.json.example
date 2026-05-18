@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "brain": {
+      "command": "/absolute/path/to/.venv/bin/python",
+      "args": ["/absolute/path/to/brain-mcp/brain_cli.py", "serve"],
+      "env": {
+        "OLLAMA_KEEP_ALIVE": "-1"
+      }
+    }
+  }
+}

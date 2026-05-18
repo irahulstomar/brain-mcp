@@ -1,0 +1,32 @@
+# brain-mcp storage (never commit the brain's own data)
+.brain/
+**/.brain/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# SQLite artifacts
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+
+# Claude Code machine-specific settings (keep skills, drop local config)
+.claude/settings.local.json
+
+# Internal build scaffolding (not needed by users)
+brain-mcp-BUILD-PROMPT.md
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

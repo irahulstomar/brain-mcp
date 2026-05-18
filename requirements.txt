@@ -1,0 +1,6 @@
+chromadb>=1.5
+ollama>=0.6
+mcp>=1.27
+trafilatura>=2.0
+pymupdf4llm>=1.27
+markitdown>=0.0.2
