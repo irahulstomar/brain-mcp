@@ -80,6 +80,18 @@ BRAIN_VAULT=/path/to/notes brain index
 Vault resolution order: `BRAIN_VAULT` env → `~/.brain/config.json` → Obsidian
 auto-detect → error.
 
+## Use it with other AI tools
+
+`setup` registers the brain for Claude, then offers to also register it for
+**Codex, Gemini CLI, Cursor, and Windsurf**. Do it any time:
+
+```bash
+brain mcp                                  # interactive picker
+brain mcp --client codex --client cursor   # non-interactive
+```
+
+It merges into each tool's MCP config without disturbing your other servers.
+
 ## Performance
 
 The embedding model is kept resident (`keep_alive=-1` on every call **and**

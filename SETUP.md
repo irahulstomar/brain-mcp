@@ -89,6 +89,22 @@ If the `claude` CLI is not available, register manually:
 
 The command is always: `<venv-python> <repo>/brain_cli.py serve`.
 
+**Other AI CLI tools.** After the Claude registration, `brain_cli.py setup`
+asks the user whether to also register the brain MCP for **Codex, Gemini CLI,
+Cursor, or Windsurf**. If they say yes, it writes the correct config for each
+chosen tool (merging, never clobbering existing servers):
+
+| Tool | Config file |
+|------|-------------|
+| OpenAI Codex CLI | `~/.codex/config.toml` (`[mcp_servers.brain]`) |
+| Gemini CLI | `~/.gemini/settings.json` (`mcpServers.brain`) |
+| Cursor | `~/.cursor/mcp.json` (`mcpServers.brain`) |
+| Windsurf | `~/.codeium/windsurf/mcp_config.json` (`mcpServers.brain`) |
+
+This can be re-run any time, standalone:
+`<venv-python> brain_cli.py mcp` (interactive) or
+`<venv-python> brain_cli.py mcp --client codex --client cursor`.
+
 ### Step 6 — First index
 
 ```
